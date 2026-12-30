@@ -2519,6 +2519,14 @@
     "featured": false
   },
   {
+    "name": "ToolConv",
+    "url": "https://toolconv.com/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free suite of 50 browser-local tools for PDF, AVIF and HEIC images, JSON, CSV, QR codes, and units with zero file uploads.",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
